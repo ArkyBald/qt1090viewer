@@ -1,0 +1,12 @@
+<RCC>
+    <qresource>
+        <file>Qt1090viewer.qmlproject</file>
+        <file>Qt1090viewer/Constants.qml</file>
+        <file>Qt1090viewer/EventListModel.qml</file>
+        <file>Qt1090viewer/EventListSimulator.qml</file>
+        <file>Qt1090viewer/qmldir</file>
+        <file>Qt1090viewerContent/App.qml</file>
+        <file>Qt1090viewerContent/Screen01.ui.qml</file>
+        <file>qtquickcontrols2.conf</file>
+    </qresource>
+</RCC>
